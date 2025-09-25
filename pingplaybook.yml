@@ -1,0 +1,8 @@
+---
+- name: just a ping 
+  hosts: all 
+  tasks:
+    - name: just the ping test
+      ansible.builtin.ping:
+
+
